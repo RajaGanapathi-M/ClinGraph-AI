@@ -3,11 +3,52 @@ import React, { useState, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import "./style.css";
 
-const API =
-  import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API = (
+  import.meta.env.VITE_API_URL ||
+  "http://127.0.0.1:8000"
+).replace(/\/+$/, "");
 
-async function request(path, options) {
-  const response = await fetch(API + path, options);
+let demoToken = "";
+
+async function request(path, options = {}) {
+
+  async function sendRequest() {
+    const headers = new Headers(options.headers || {});
+
+    if (demoToken) {
+      headers.set("X-Demo-Token", demoToken);
+    }
+
+    return fetch(API + path, {
+      ...options,
+      headers,
+      redirect: "error"
+    });
+  }
+
+  let response = await sendRequest();
+
+  // Request evaluator access token
+  if (response.status === 401) {
+    demoToken = "";
+
+    const enteredToken = window.prompt(
+      "Enter ClinGraph AI demo access token"
+    );
+
+    if (!enteredToken?.trim()) {
+      throw new Error("Demo access token is required.");
+    }
+
+    demoToken = enteredToken.trim();
+
+    response = await sendRequest();
+  }
+
+  if (response.status === 401) {
+    demoToken = "";
+    throw new Error("Invalid demo access token.");
+  }
 
   if (!response.ok) {
     throw new Error(
