@@ -31,7 +31,50 @@ app.add_middleware(
 
 
 DEMO_ACCESS_TOKEN = os.getenv("DEMO_ACCESS_TOKEN", "")
+from collections import deque
+from threading import Lock
+from time import monotonic
 
+DEMO_ACCESS_TOKEN = os.getenv("DEMO_ACCESS_TOKEN", "")
+
+PUBLIC_DEMO = os.getenv("PUBLIC_DEMO", "0") == "1"
+
+request_times = deque()
+request_lock = Lock()
+
+if os.getenv("RENDER") and not PUBLIC_DEMO and not DEMO_ACCESS_TOKEN:
+    raise RuntimeError("DEMO_ACCESS_TOKEN is required")
+
+
+def verify_demo_access(
+    token: str = Header(default="", alias="X-Demo-Token")
+):
+    if PUBLIC_DEMO:
+        now = monotonic()
+
+        with request_lock:
+            while request_times and now - request_times[0] >= 60:
+                request_times.popleft()
+
+            if len(request_times) >= 60:
+                raise HTTPException(
+                    status_code=429,
+                    detail="Too many requests. Try again later."
+                )
+
+            request_times.append(now)
+
+        return
+
+    if DEMO_ACCESS_TOKEN:
+        if not secrets.compare_digest(
+            token.encode(),
+            DEMO_ACCESS_TOKEN.encode()
+        ):
+            raise HTTPException(
+                status_code=401,
+                detail="Invalid demo access token"
+            )
 if os.getenv("RENDER") and not DEMO_ACCESS_TOKEN:
     raise RuntimeError("DEMO_ACCESS_TOKEN is required")
 
