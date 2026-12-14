@@ -36,9 +36,7 @@ from threading import Lock
 from time import monotonic
 
 DEMO_ACCESS_TOKEN = os.getenv("DEMO_ACCESS_TOKEN", "")
-PUBLIC_DEMO = os.getenv(
-    "PUBLIC_DEMO", "0"
-).strip() == "1"
+PUBLIC_DEMO = os.getenv("PUBLIC_DEMO", "0").strip() == "1"
 
 print(f"PUBLIC_DEMO active: {PUBLIC_DEMO}", flush=True)
 request_times = deque()
