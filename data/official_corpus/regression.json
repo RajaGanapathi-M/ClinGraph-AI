@@ -1,0 +1,190 @@
+[
+  {
+    "question": "How should AFib be assessed?",
+    "expected_title": "Atrial Fibrillation"
+  },
+  {
+    "question": "How does ICMR assess high blood pressure in adults?",
+    "expected_title": "Hypertension in Adults"
+  },
+  {
+    "question": "What is the initial approach to nosebleeds?",
+    "expected_title": "Epistaxis"
+  },
+  {
+    "question": "How is acute rhinosinusitis diagnosed?",
+    "expected_title": "Acute Rhinosinusitis"
+  },
+  {
+    "question": "What is the approach to persistent symptoms in chronic rhinosinusitis?",
+    "expected_title": "Chronic Rhinosinusitis"
+  },
+  {
+    "question": "How should adults with CKD be evaluated?",
+    "expected_title": "Chronic Kidney Disease(CKD)"
+  },
+  {
+    "question": "What investigations help in acute kidney injury?",
+    "expected_title": "Acute Kidney Injury(AKI)"
+  },
+  {
+    "question": "What is the diagnostic workflow for a UTI?",
+    "expected_title": "Urinary Tract Infection(UTI)"
+  },
+  {
+    "question": "What does the clinical workflow say about epilepsy follow-up?",
+    "expected_title": "Epilepsy"
+  },
+  {
+    "question": "How should a febrile child be evaluated?",
+    "expected_title": "Fever in Children"
+  },
+  {
+    "question": "What is the approach to severe acute malnutrition?",
+    "expected_title": "Severe Acute Malnutrition(SAM)"
+  },
+  {
+    "question": "Where can I find the ICMR guidance on postpartum hemorrhage?",
+    "expected_title": "Post partum haemorrhage(PPH)"
+  },
+  {
+    "question": "Which workflow covers spirometry in COPD?",
+    "expected_title": "Chronic Obstructive Pulmonary Disease(COPD)"
+  },
+  {
+    "question": "What does ICMR recommend for screening adults with T2DM?",
+    "expected_title": "Diabetes Type II"
+  },
+  {
+    "question": "What workflow covers insulin in type 1 diabetes?",
+    "expected_title": "Diabetes Type I"
+  },
+  {
+    "question": "How should diabetic ketoacidosis be assessed?",
+    "expected_title": "Diabetic Ketoacidosis"
+  },
+  {
+    "question": "What are the assessment steps for hyponatremia?",
+    "expected_title": "Hyponatremia"
+  },
+  {
+    "question": "Which pathway covers initial evaluation of appendicitis?",
+    "expected_title": "Appendicitis"
+  },
+  {
+    "question": "What does ICMR recommend checking in neonatal jaundice?",
+    "expected_title": "Neonatal Jaundice"
+  },
+  {
+    "question": "Where is the ICMR workflow for diabetic retinopathy screening?",
+    "expected_title": "Diabetic Retinopathy"
+  },
+  {
+    "question": "Which guideline covers oral and lip cancer?",
+    "expected_title": "Oral and Lip Cancer"
+  },
+  {
+    "question": "Where is the ICMR workflow for Kawasaki disease?",
+    "expected_title": "Kawasaki Disease"
+  },
+  {
+    "question": "What is the management workflow for an acute scrotum in a child?",
+    "expected_title": "Acute Scrotum"
+  },
+  {
+    "question": "What is the ICMR guideline for antimicrobial use in common syndromes?",
+    "expected_title": "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019)"
+  },
+  {
+    "question": "What is in the 2018 ICMR type 2 diabetes guideline on glycemic targets?",
+    "expected_title": "ICMR Guidelines for Management of Type 2 Diabetes (2018)"
+  },
+  {
+    "question": "How can I repair a bicycle chain?",
+    "expected_title": null
+  },
+  {
+    "question": "What is the syntax for a spreadsheet pivot table?",
+    "expected_title": null
+  },
+  {
+    "question": "Who painted The Starry Night?",
+    "expected_title": null
+  },
+  {
+    "question": "What is the recommended management?",
+    "expected_title": null
+  },
+  {
+    "question": "How do I treat malfunctioning flux capacitors in a spaceship?",
+    "expected_title": null
+  },
+  {
+    "question": "What workflow covers pain that starts near the belly button and moves to the right iliac fossa?",
+    "expected_title": "Appendicitis"
+  },
+  {
+    "question": "Which guideline covers persistent vaginal bleeding after delivery?",
+    "expected_title": "Post partum haemorrhage(PPH)"
+  },
+  {
+    "question": "Which workflow describes rescue evaluation after nose bleeding?",
+    "expected_title": "Epistaxis"
+  },
+  {
+    "question": "Where can I find a workflow about anginal chest pain on exertion?",
+    "expected_title": "Stable angina"
+  },
+  {
+    "question": "Where does ICMR discuss resectability in pancreatic cancer?",
+    "expected_title": "ICMR Pancreatic Cancer Consensus Guideline"
+  },
+  {
+    "question": "What is the ICMR guideline for pretreatment evaluation in cervical cancer?",
+    "expected_title": "ICMR Cervical Cancer Consensus Guideline"
+  },
+  {
+    "question": "Which ICMR guideline covers staging of colorectal cancer?",
+    "expected_title": "ICMR Colorectal Cancer Consensus Guideline"
+  },
+  {
+    "question": "What ICMR guideline covers risk stratification of prostate cancer?",
+    "expected_title": "ICMR Prostate Cancer Consensus Guideline"
+  },
+  {
+    "question": "Where can I find the ICMR guidelines for newly diagnosed multiple myeloma?",
+    "expected_title": "ICMR Multiple Myeloma Consensus Guideline"
+  },
+  {
+    "question": "What is the ICMR guideline on ovarian cancer staging?",
+    "expected_title": "ICMR Ovarian Cancer Consensus Guideline"
+  },
+  {
+    "question": "What is the ICMR consensus guideline on surgery for breast cancer?",
+    "expected_title": "ICMR Breast Cancer Consensus Guideline"
+  },
+  {
+    "question": "Which ICMR workflow covers checking glucose in a newborn with suspected hypoglycemia?",
+    "expected_title": "Neonatal Hypoglycemia"
+  },
+  {
+    "question": "Where does ICMR describe the examination for acute appendicitis?",
+    "expected_title": "Appendicitis"
+  },
+  {
+    "question": "What does the ICMR workflow say about initial management of a child with severe pneumonia?",
+    "expected_title": "Severe pneumonia"
+  },
+  {
+    "question": "Which ICMR guideline discusses colonoscopy in the diagnostic workup of colorectal cancer?",
+    "expected_title": "ICMR Colorectal Cancer Consensus Guideline"
+  },
+  {
+    "question": "Where in the prostate cancer guideline does ICMR discuss a diagnostic biopsy?",
+    "expected_title": "ICMR Prostate Cancer Consensus Guideline"
+  },
+  {
+    "question": "Which ICMR consensus guideline discusses sentinel node biopsy in breast cancer?",
+    "expected_title": "ICMR Breast Cancer Consensus Guideline"
+  }
+]

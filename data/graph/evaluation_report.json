@@ -1,0 +1,520 @@
+{
+  "in_scope": 42,
+  "out_of_scope": 5,
+  "top1": 0.8571428571428571,
+  "top5": 0.8809523809523809,
+  "mrr5": 0.8650793650793651,
+  "abstention_rate": 1.0,
+  "mean_latency_ms": 2259.137659574468,
+  "clinical_accuracy_measured": false,
+  "benchmark_type": "regression (not independent clinical validation)",
+  "cases": [
+    {
+      "question": "How should AFib be assessed?",
+      "expected_title": "Atrial Fibrillation",
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 19567.35
+    },
+    {
+      "question": "How does ICMR assess high blood pressure in adults?",
+      "expected_title": "Hypertension in Adults",
+      "returned": [
+        "Hypertension in Adults"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2870.55
+    },
+    {
+      "question": "What is the initial approach to nosebleeds?",
+      "expected_title": "Epistaxis",
+      "returned": [
+        "Epistaxis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1265.86
+    },
+    {
+      "question": "How is acute rhinosinusitis diagnosed?",
+      "expected_title": "Acute Rhinosinusitis",
+      "returned": [
+        "Acute Rhinosinusitis",
+        "Acute Aortic Syndrome",
+        "Chronic Rhinosinusitis",
+        "Acute Scrotum",
+        "Acute paralysis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 4152.07
+    },
+    {
+      "question": "What is the approach to persistent symptoms in chronic rhinosinusitis?",
+      "expected_title": "Chronic Rhinosinusitis",
+      "returned": [
+        "Chronic Rhinosinusitis",
+        "Acute Rhinosinusitis",
+        "Chronic Kidney Disease(CKD)",
+        "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
+        "Chronic Lower Limb Ischemia (CLLI)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2254.46
+    },
+    {
+      "question": "How should adults with CKD be evaluated?",
+      "expected_title": "Chronic Kidney Disease(CKD)",
+      "returned": [
+        "Chronic Kidney Disease(CKD)",
+        "Acute Kidney Injury(AKI)",
+        "Kawasaki Disease",
+        "Sickle Cell Disease",
+        "Chronic Obstructive Pulmonary Disease(COPD)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2758.66
+    },
+    {
+      "question": "What investigations help in acute kidney injury?",
+      "expected_title": "Acute Kidney Injury(AKI)",
+      "returned": [
+        "Acute Kidney Injury(AKI)",
+        "Acute Urinary Retention",
+        "Chronic Kidney Disease(CKD)",
+        "Spinal Injury",
+        "Acute Rhinosinusitis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2393.64
+    },
+    {
+      "question": "What is the diagnostic workflow for a UTI?",
+      "expected_title": "Urinary Tract Infection(UTI)",
+      "returned": [
+        "Urinary Tract Infection(UTI)",
+        "Acute Urinary Retention"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1353.6
+    },
+    {
+      "question": "What does the clinical workflow say about epilepsy follow-up?",
+      "expected_title": "Epilepsy",
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 649.57
+    },
+    {
+      "question": "How should a febrile child be evaluated?",
+      "expected_title": "Fever in Children",
+      "returned": [
+        "Fever in Children",
+        "Dengue fever"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1412.89
+    },
+    {
+      "question": "What is the approach to severe acute malnutrition?",
+      "expected_title": "Severe Acute Malnutrition(SAM)",
+      "returned": [
+        "Severe Acute Malnutrition(SAM)",
+        "Severe pneumonia",
+        "Acute Scrotum",
+        "Acute Urinary Retention",
+        "Acute Aortic Syndrome"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 3211.17
+    },
+    {
+      "question": "Where can I find the ICMR guidance on postpartum hemorrhage?",
+      "expected_title": "Post partum haemorrhage(PPH)",
+      "returned": [
+        "Post partum haemorrhage(PPH)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1556.29
+    },
+    {
+      "question": "Which workflow covers spirometry in COPD?",
+      "expected_title": "Chronic Obstructive Pulmonary Disease(COPD)",
+      "returned": [
+        "Chronic Obstructive Pulmonary Disease(COPD)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1833.25
+    },
+    {
+      "question": "What does ICMR recommend for screening adults with T2DM?",
+      "expected_title": "Diabetes Type II",
+      "returned": [
+        "Diabetes Type I",
+        "ICMR Guidelines for Management of Type 2 Diabetes (2018)",
+        "Diabetes Type II"
+      ],
+      "rank": 3,
+      "abstained": false,
+      "latency_ms": 1542.69
+    },
+    {
+      "question": "What workflow covers insulin in type 1 diabetes?",
+      "expected_title": "Diabetes Type I",
+      "returned": [
+        "Diabetes Type I",
+        "ICMR Guidelines for Management of Type 2 Diabetes (2018)",
+        "Diabetes Type II"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1520.1
+    },
+    {
+      "question": "How should diabetic ketoacidosis be assessed?",
+      "expected_title": "Diabetic Ketoacidosis",
+      "returned": [
+        "Diabetic Ketoacidosis",
+        "Diabetic Retinopathy",
+        "Diabetic Foot"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 570.63
+    },
+    {
+      "question": "What are the assessment steps for hyponatremia?",
+      "expected_title": "Hyponatremia",
+      "returned": [
+        "Hyponatremia"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 397.97
+    },
+    {
+      "question": "Which pathway covers initial evaluation of appendicitis?",
+      "expected_title": "Appendicitis",
+      "returned": [
+        "Appendicitis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 907.86
+    },
+    {
+      "question": "What does ICMR recommend checking in neonatal jaundice?",
+      "expected_title": "Neonatal Jaundice",
+      "returned": [
+        "Neonatal Jaundice"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1251.09
+    },
+    {
+      "question": "Where is the ICMR workflow for diabetic retinopathy screening?",
+      "expected_title": "Diabetic Retinopathy",
+      "returned": [
+        "Diabetic Retinopathy",
+        "Diabetic Ketoacidosis",
+        "Diabetic Foot"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 545.93
+    },
+    {
+      "question": "Which guideline covers oral and lip cancer?",
+      "expected_title": "Oral and Lip Cancer",
+      "returned": [
+        "Oral and Lip Cancer",
+        "Lung Cancer"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1444.22
+    },
+    {
+      "question": "Where is the ICMR workflow for Kawasaki disease?",
+      "expected_title": "Kawasaki Disease",
+      "returned": [
+        "Kawasaki Disease"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1406.82
+    },
+    {
+      "question": "What is the management workflow for an acute scrotum in a child?",
+      "expected_title": "Acute Scrotum",
+      "returned": [
+        "Acute Scrotum",
+        "Severe Acute Malnutrition(SAM)",
+        "Acute Encephalitis Syndrome(AES)",
+        "Acute Rhinosinusitis",
+        "Acute paralysis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1711.71
+    },
+    {
+      "question": "What is the ICMR guideline for antimicrobial use in common syndromes?",
+      "expected_title": "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019)",
+      "returned": [
+        "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 4103.69
+    },
+    {
+      "question": "What is in the 2018 ICMR type 2 diabetes guideline on glycemic targets?",
+      "expected_title": "ICMR Guidelines for Management of Type 2 Diabetes (2018)",
+      "returned": [
+        "ICMR Guidelines for Management of Type 2 Diabetes (2018)"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1800.55
+    },
+    {
+      "question": "How can I repair a bicycle chain?",
+      "expected_title": null,
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 295.12
+    },
+    {
+      "question": "What is the syntax for a spreadsheet pivot table?",
+      "expected_title": null,
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 343.45
+    },
+    {
+      "question": "Who painted The Starry Night?",
+      "expected_title": null,
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 309.22
+    },
+    {
+      "question": "What is the recommended management?",
+      "expected_title": null,
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 0.26
+    },
+    {
+      "question": "How do I treat malfunctioning flux capacitors in a spaceship?",
+      "expected_title": null,
+      "returned": [],
+      "rank": null,
+      "abstained": true,
+      "latency_ms": 375.65
+    },
+    {
+      "question": "What workflow covers pain that starts near the belly button and moves to the right iliac fossa?",
+      "expected_title": "Appendicitis",
+      "returned": [
+        "Neck Pain"
+      ],
+      "rank": null,
+      "abstained": false,
+      "latency_ms": 1093.55
+    },
+    {
+      "question": "Which guideline covers persistent vaginal bleeding after delivery?",
+      "expected_title": "Post partum haemorrhage(PPH)",
+      "returned": [
+        "Image Guided Management of Vaginal Bleeding"
+      ],
+      "rank": null,
+      "abstained": false,
+      "latency_ms": 1295.49
+    },
+    {
+      "question": "Which workflow describes rescue evaluation after nose bleeding?",
+      "expected_title": "Epistaxis",
+      "returned": [
+        "Epistaxis"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 564.53
+    },
+    {
+      "question": "Where can I find a workflow about anginal chest pain on exertion?",
+      "expected_title": "Stable angina",
+      "returned": [
+        "Chest Trauma",
+        "Neck Pain"
+      ],
+      "rank": null,
+      "abstained": false,
+      "latency_ms": 926.39
+    },
+    {
+      "question": "Where does ICMR discuss resectability in pancreatic cancer?",
+      "expected_title": "ICMR Pancreatic Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Pancreatic Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2340.37
+    },
+    {
+      "question": "What is the ICMR guideline for pretreatment evaluation in cervical cancer?",
+      "expected_title": "ICMR Cervical Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Cervical Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2642.3
+    },
+    {
+      "question": "Which ICMR guideline covers staging of colorectal cancer?",
+      "expected_title": "ICMR Colorectal Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Colorectal Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1950.41
+    },
+    {
+      "question": "What ICMR guideline covers risk stratification of prostate cancer?",
+      "expected_title": "ICMR Prostate Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Prostate Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2185.16
+    },
+    {
+      "question": "Where can I find the ICMR guidelines for newly diagnosed multiple myeloma?",
+      "expected_title": "ICMR Multiple Myeloma Consensus Guideline",
+      "returned": [
+        "ICMR Multiple Myeloma Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1997.58
+    },
+    {
+      "question": "What is the ICMR guideline on ovarian cancer staging?",
+      "expected_title": "ICMR Ovarian Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Ovarian Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 4103.43
+    },
+    {
+      "question": "What is the ICMR consensus guideline on surgery for breast cancer?",
+      "expected_title": "ICMR Breast Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Breast Cancer Consensus Guideline",
+        "Breast Cancer"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 6549.17
+    },
+    {
+      "question": "Which ICMR workflow covers checking glucose in a newborn with suspected hypoglycemia?",
+      "expected_title": "Neonatal Hypoglycemia",
+      "returned": [
+        "Neonatal Hypoglycemia",
+        "Critical Heart Disease in the Newborn"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1552.74
+    },
+    {
+      "question": "Where does ICMR describe the examination for acute appendicitis?",
+      "expected_title": "Appendicitis",
+      "returned": [
+        "Appendicitis",
+        "Acute Rhinosinusitis",
+        "Acute Aortic Syndrome",
+        "Acute Limb Ischemia",
+        "Acute Urinary Retention"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2089.51
+    },
+    {
+      "question": "What does the ICMR workflow say about initial management of a child with severe pneumonia?",
+      "expected_title": "Severe pneumonia",
+      "returned": [
+        "Severe pneumonia",
+        "Severe Acute Malnutrition(SAM)",
+        "Child and Adolescent Behavioral Disorders",
+        "Child and Adolescent Developmental Disorders",
+        "Child and Adolescent Emotional Disorders"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2189.25
+    },
+    {
+      "question": "Which ICMR guideline discusses colonoscopy in the diagnostic workup of colorectal cancer?",
+      "expected_title": "ICMR Colorectal Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Colorectal Cancer Consensus Guideline",
+        "ICMR Uterine Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 1808.88
+    },
+    {
+      "question": "Where in the prostate cancer guideline does ICMR discuss a diagnostic biopsy?",
+      "expected_title": "ICMR Prostate Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Prostate Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 2080.1
+    },
+    {
+      "question": "Which ICMR consensus guideline discusses sentinel node biopsy in breast cancer?",
+      "expected_title": "ICMR Breast Cancer Consensus Guideline",
+      "returned": [
+        "ICMR Breast Cancer Consensus Guideline",
+        "Breast Cancer",
+        "ICMR Prostate Cancer Consensus Guideline",
+        "ICMR Uterine Cancer Consensus Guideline",
+        "ICMR Cervical Cancer Consensus Guideline"
+      ],
+      "rank": 1,
+      "abstained": false,
+      "latency_ms": 7004.29
+    }
+  ]
+}

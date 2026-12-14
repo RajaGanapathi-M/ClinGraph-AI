@@ -1,0 +1,1772 @@
+[
+  {
+    "title": "Atrial Fibrillation",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823343_cardiology_1-1.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4c1f2004ef6d22f6a73d598cc8259bd9abca573375e418ea20e0e2f5d373122e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Bradyarrythmias",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771492063_bradyarrthymia13_2_2.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "02aa8512bb92c158e055152b6218b88dc9b935c61fad1eae6b93d0ab3ed1c6b2",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Heart failure",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823345_cardiology_1-3.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "bc975cec3871945972a0c2518f9735ed6b28e5027f0f2736506f27fc9c569a8a",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "NSTEMI",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-4.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4f8dcd7b654d01c71f89ce196bd4889a071413782570744536b00a3cba82d7e0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Stable angina",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-6.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c3b903e62bdc445cad8e95f6be229925a8404d85f0b2d04a1f8833dbd4ca875f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "STEMI",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768823342_cardiology_1-5.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "98c6bed931ac43c6721026d26517b608e33079ed817c36e6dfc6920462c5f17f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hypertension in Adults",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1778941063_hypertensioninadults_final.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "bffc8acfa65ce92ec2d9bb914f8232b397603b8c1b0a30f1906261492a0f2ab0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Rhinosinusitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952292_ent_acute_rhinosinusitis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "5b01c817d94102f1584784a32c865426b1b216cae1b43bd3a2a0f2c6ce6a2c76",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Chronic Rhinosinusitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_chronic_rhinosinusitis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "7716efaa53610355d98ce834eb0b619d235f6bdc36393e3441fa5edc756e3187",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Epistaxis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952351_ent_epistaxis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c41d4ef4dbd7a4d53f2f25290246d530e8ddd46c7cc26fd5d26a32f71bd8d122",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hearing Impairment",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_hearing_impairment.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "839fb5c856c31c1a59d4412c7ead67c932b280b8a3e74e0b0be90c2a38e64208",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neck Space Infection",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_neck_space_infection.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "a4b6aacccd6401b9c3fcee564317abd2acdf71a53eaf14e2c30774b350a0c588",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Otorrhoea",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952350_ent_otorrhoea.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c6db65faeaa3212f615e1cc64b6b163808001894144a0ed49a0d316e75a16281",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Pharyngitis and Sore Throat",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952349_ent_pharyngitis_and_sore_throat.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b6ef7c83a6b4bd4042665d1635d658470cb7660b66a1948ee1f7d2bb151d0ba4",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Kidney Injury(AKI)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807239_acutekidneyinjury-updated.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "16f317952e6b0edc1d418ee9ac99eb916bb562d6c851825dc4571a6379111f2c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Chronic Kidney Disease(CKD)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_chronickidneydisease-updated.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "43f8a22761c71b0df139d2c6c6dfbb31383247ba744dd5d3dc94f8630dfbd19e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Glomerular Diseases",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807344_glomerulardiseases-updated.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "77664e08a0bb59c94a2c5d6cbaac59eea9f6ea31b58278ea0a9526e1db3ded3b",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Urinary Tract Infection(UTI)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807340_uti.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4564d5228ba1a29e34f4457302f8e97bb2b0b6f3adf5b1024f6942cafe575ed8",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hemodialysis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807343_hemodialysis-new2.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "d38555e3432dfe6a262ed70876657be45281a75f49491a91117faf30c7d0dd0e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Peritoneal Dialysis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1784807341_peritonealdialysis-new1.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "86efa158bae4a1adb0e4633c3305180d32e362c0d87e8af4d4364c0aef1b1911",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute paralysis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952346_neurology_acute_paralysis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "85c8759ab6297174d0f54007884e2fbeecf8e1c285d5fbcdb0918ff9c41f74fc",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Dementia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_dementia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b1e1c604670dc08624344e182517d1d229e1570011464e12ac258f7dac455fee",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Epilepsy",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952345_neurology_epilepsy.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "bb32b2772608d10952204f7473bf14f0beeeb064d9c0a09681b0566368b03fdf",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Headache",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952344_neurology_headache.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4c390a218df0dd29782444a37441647a392015e50e001c5234d2430ba3ec2dcc",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neuro-infections",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952343_neurology_neuroinfections.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e68e49918d96aa3e6397fdf6d7ade65feee86a67f87b6172a86090d45bb0e3c0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Stroke",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952342_neurology_stroke.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "fad89b1fce79275f0836e6057782b9de6120d8c4874ffcbcf18edd379c9e7eca",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Antenatal Diagnosis and Management",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1771568619_ante-natalmanagementofnormalpregnancy-7.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e594042e40da95f17254f33ae7a0147c63ca4c095fb94686c3561568f62e0366",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Dilatation & Curettage(D&C)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateddc.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "0f99484d4c418a86d65630d170e79ac3a25650010b0dadf3d798f44023690797",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Fibroids and polyps",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updateduterinefibroidsandpolyps.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "acd5994a092635ee873139d3e6774d84a8d37fc367a990b0eb5291487b2ce655",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Heavy menstrual bleeding",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382529_updatedheavymenstrualbleeding.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "59598ff0319c959904ff031d56b512c9cacf827b134db33d5ed1429621b38784",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hysterectomy",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedhysterectomyforbenigngynaecologicalconditions.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "1dcf42caae76e96f85468b426d558a1723be4ba45a156f4a2733059ae0b1fbf3",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Post partum haemorrhage(PPH)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768382528_updatedpostpartumhaemorrhage.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "2d448535649a68214ea03922f674a586e4ea2b273a98e9f9dc958cb1ee6af3ec",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Encephalitis Syndrome(AES)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725959608_paediatrics_acute_encephalitis_syndrome.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "d500a73567eba521d0e84a69c029608eda9353810fa564bf2dde904cb8e60394",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Dengue fever",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_dengue_fever.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "81b6c4477a3902de582653c1273668f7ec8cbcab8688f6ee126f4a373b2f90f5",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diarrhea",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_diarrhea.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "22a2fcdfb18c7a5c1fce3c366090d4b34041a9ba8cd4372683e1cc7e96ca7b38",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Fever in Children",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_fever_in_children.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "db1e43075e879b04cdc8ad471d83b73eddc9fd156578ae4a7f2240984af778ce",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Sepsis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952338_paediatrics_sepsis_and_septic_shock_in_children.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "1583389fc8d0d342b3bfc9fd75c521a54aac8589dcc28ad1dd5829d18cf881cf",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Severe Acute Malnutrition(SAM)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952337_paediatrics_severe_acute_malnutrition.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "0d7bf610dd5ffc8004b0962842e434956fea428a51dafcd016f9c25221dac144",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Severe pneumonia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952336_paediatrics_severe_pneumonia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "71902c9b3a61d97e4192d062cb46d5b27003331855679de41b212720eaf2574f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Alcohol Use Disorder",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952335_psychiatry_alcohol_use_disorders.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "5264de4b95c195c4915be0bff2d37a59517712d1931208a7586d791d4a6341ea",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Anxiety and OCD",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_anxiety_disorder.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "abb9cca061fd9bea5421d727f74ef3fff4f2591b52ee57b7f764232ac9d09168",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Child and Adolescent Behavioral Disorders",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_child_behavioral_disorder.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "6cdf403e55d818aa89f56042f9268cf307c5a19fdaacdbd7d085ae0e274ac422",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Child and Adolescent Developmental Disorders",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952333_psychiatry_developmental_problems.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "3f263631ba2fbcd20cc4a9929507ed999503120191863da6c65825ed2b45a18a",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Child and Adolescent Emotional Disorders",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_childhood_emotional_disorders.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "fec9e144501813ba78e324a871ac246009541e39acd268101d0ec7f8de383b8e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Depression",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952332_psychiatry_depression.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "418e755363ef868b02f4e9d4ac719a84d953c3bfda10e37115c68436ffabf952",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Psychotic Disorders",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952331_psychiatry_psychosis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e0183c36092fc3290dd8c1ad6c2f718ebf4796d3bb9369e9d6480912a420e08a",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Somatoform Disorders",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952330_psychiatry_somatoform_disorder.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "1160620fef5424fba142c76e048a616f706cdcbd0604cd9a380eaf4204e00efa",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute respiratory infections(ARI)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725963734_pulmonology_acute_respiratory_infections.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "69ef4297568165b53a3906579e5bde9adb35767ae1e245fcf5ced15be58e943f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Asthma",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_asthma.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4a96115a9bbad018562082654e2d8ae90349a3a04bdfcbbebda790fc56e3fc8c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Chronic Obstructive Pulmonary Disease(COPD)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952329_pulmonology_chronic_obstructive_pulmonary_disease.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "15e5aba9f91adcdcaf14a9700bca51100071bc1261ef0f1070ada0345333ad6f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Respiratory failure",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725952328_pulmonology_respiratory_failure.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4248f634ada7e4ec93962b4a66166b67c15498ca81067dab0d10a38b6b163ec4",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Urinary Retention",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800257_acuteurinaryretentioninmen3.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b81880571b800dc92b17be4e95ec73ce4b4938648b802cfc043140bb8d0b1bac",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Gross hematuria",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_grosshaematuria-2.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "3a8fd486be69c90341444821f3afa5c9ab2852e297650addda4225097a36cc5d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Male infertility",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1765885318_maleinfertility2.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "75dd6411c85b40c553557f92cc3ff7be3a98b702f94ee9abdd11e0a7288ef5cc",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Renal & Ureteric Stones",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800256_renalanduretericstones3.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f5dcbb55a23e68b1e41f6871aa7338cf75a569d87662f3d9609a76748edc7d4e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Scrotal swelling",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1768800255_scrotalswelling3.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e6b9da5dc40246d213eb5b5f23d98ea8cb03d488b50b49f809e99d0890cf0336",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Abdominal Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b40b0ddbfe3c7c9d3e71cacc7ed5c2bb0138acf0487f22762192facb9732aa9d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Lymph Node Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_2_adult_lymphadenopathy_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "1ee1504436f71baacdc4a51d1f8c86927753136fff729c2ca1d11a1c750754ef",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Musculoskeletal Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_3_eptb-musculoskeletal_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b1b9737fe66b9000fefef51c7312278d6f79f1c63e4f947314025dbae463ddf6",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Pericardial Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_4_pericardial_tb_15032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "07856946e324b4a2f780badd3e4c61e4783ddf0d81e2d69462540d6da3745d50",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Pleural Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964689_5_plural_tb_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "07c9f17d3bb371f51f934312c103903255140fd8df395260087d08c16291c002",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Adult Tubercular Meningitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_6_adult_tbm_21032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "20240d8db5efb2c2cec16d4d6ea0087b14b57195e4f0242b187ae57e715f9526",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Cutaneous Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_7_skin_tuberculosis_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "56d50f01766fb5001f21e09108f2861393f33b57c032c5bafdb5367162268d13",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Female Genital Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_8_fgtm_15032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "86dd3d96e76753eec66d6d78569979fdcec32b1ccad803f0325899edfc30a5b2",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Genitourinary Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964688_9_genitourinary_tuberculosis_16032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4d24014e030c9a7b9ae713608c422f372c4109bfcf65d005e14dbf5470fd7de5",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Intraocular Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964687_10_intraocular_tuberculosis_15032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "aea26984bfb3e2a87173b7242ffc8fa96c9869382371c9d48093561b2ad46673",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "ATT Drug Dosages",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_2_ntep_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b4b00d3430762ef9ef421a6966b6fa9a13e993640d2c18c2a936fef23f93eea1",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "ATT Hepatitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964686_3_antitubercular_therapy_hepatitis_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b6241e018f2a718c76b7e7c504c1916bdbc211b2117db17a436d3e51047f045f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Microbiological Workup for Adult Extrapulmonary TB",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964685_1_microbiological_18032022.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "930cd3ca80fcd218c8288a1fdf6af5a52b9c7cea00f8c9e4ffd7d2ad73e7ccb0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric Abdominal Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_1_paediatric_abdominal_tb.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "33487549ea0270b7d6c31a441149cbb1029db44aad313e843b3d2fd758607a70",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric Intrathoracic Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964684_2_paediatric_intrathoracis_tb.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f05e9b86176ed69d982816ff9c16841ca81e920952ba89a6962cdaac13fc9878",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric Lymph node Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964682_3_paediatric_ln_tb.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b432c6a5d66ddd30b3b1b057cf60e8073e88ad3ba1b4044f194e8b15600268ba",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric Osteoarticular Tuberculosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964681_4_paediatric_osteoarticular_tb.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "336adad2ccfb65265ab89ab96d0543e4d0637d8fe82e52436a109278c42e6d61",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric Tubercular Meningitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964680_5_paediatric_tubercular_meningitis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f99ee48b3c57bdd7c8d86a25248b8d0b4ab9a500a785b3a06c7f80d1fbb72376",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acne Roseacea",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_acne_roseacea.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "4f95449f43ba97a35ac5a1469a71cdfc4199ea21e16bda593ec125edcc5bbc37",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Alopecia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_alopecia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f4727472a9d99e2084256df805517d738fb344fb25c230f7c007f2dcc635d036",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Bacterial skin Infections",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967368_bacterial_skin_infections.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "803af2c301ace485b7293930e51e039b87cedef96f138a2d73cf7605eab01a6d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Cutaneous adverse drug reactions Part A",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_a.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c682dba1d28d809bcedde7903dd4c818f23cd7b989b17c9968b9b8f19acbc8bb",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Cutaneous adverse drug reactions Part B",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_cutaneous_part_b.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "d169c982d2c26643cf6f07544823ba2a759fdc238cefefa87d557aa56f322db4",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Dermatophytosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_dermatophytoses.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b5f610fabfe8af704b800718f2504cbed6b9449eca639f30ab753dca5178c4e3",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Eczema/Dermatitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967367_eczema.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "7a50ec360133b3e95771df8f94aa96614dd265f7eede55fd5650cb148ae5e54e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Immunobullous dermatoses",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_immunobullous.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "04456625e25a6b5970c39947b8f4e06e9c1f644e99d6c325e5c84248ba2b8335",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Psoriasis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967366_psoriasis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "79d6e28ef0ff89e77ad9228d71408f13894b6e496e4a1f95fbd9da85937a6a21",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Rationale use of Topical Steroids",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_rational_use_of_topical_medications.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "42764c3586ebddc54fc302f7a7c09adf87075c7dc2402a9a30dcc93300e97936",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Scabies",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_scabies.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "30d73a971c788658cae64f25f22256a0aeecd59c4f0bcda6908c30f397c3d9a5",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Urticaria",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967365_urticaria_and_angioedema.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "3e75e93932420d421462c2f8c7dd30c08bd7bf42c580352c5a334bac53db8531",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Varicella and Herpes",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967364_varicella__herpes_zoster.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "2340a973ec63f6f4b334436a5b42dfc175c40abd06f6fa384e88cf61f3a7cb78",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Vitiligo",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1725967363_vitiligo.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "24b4a4d5122c718140e548df51762d59d99e3e67aa66a3c4a2a4a4d3c13b9213",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diabetes Type I",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567249_diabetes_mellitus_type_1.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "cc3dc5bc01a0a70ef2ae591c334aa7381858bc5350022c59be5f6dd61a3f2263",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diabetes Type II",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "bcad0bfca7c2ec3a10a9b695cec7b1f2f91881bad01d05d0ed3c94925ad820fb",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diabetic Ketoacidosis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_diabetic_ketoacidosis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "22d9d6cb470ee6a18cea80ca740aefde2926984be6c82d592a362a73b0ecec03",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Fragility Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567244_fragility_fractures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "7edbb5b35212919eb369d195f3c6c554da62d9ec8bd03f5b88abbd6fc217c99d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hyponatremia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_approach_to_hyponatremia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c301fb07e184ca35f8e89249389d94c2ec94a4114b822d2bad901fccb7cb2ab5",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hypothyroidism",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567243_hypothyroidism.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "71957a2f3c70a2b2b77913f4004d65562e2e9a84e079319262553195da909dab",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Gastrointestinal Bleed Part A",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_a.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "5ffc0c6bff9eb451051d3583e92f2b63da8ec22f3509730ee15e9e2726d19120",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Gastrointestinal Bleed Part B",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_gastrointestinal_bleed_part_b.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "182c48886ff9e1a3e0a7ca911348c7666001572e4b78ffad32f15541ba960626",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Jaundice",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567564_jaundice.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "a9497f20fc0f06f2c6ead425c3d5a9aebfcd437b3ba69c5fd5b31ae896d23dff",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Liver failure",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567562_liver_failure.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "a40c2b9f64c9ee84018e8c930e2f6687fa7b0172d6ab67a86b0271f94ccbf616",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Appendicitis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_appendicitis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "8e83441ee96c0716b724bd4001c90e751edc4eafbcbb65c0184833a11773a256",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Common Bile Duct Stone",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567743_common_bile_duct_stone.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9114cfbe32364f82963a39911b946b06f06e0c236b300e0ea9621114179b4ed6",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diabetic Foot",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_diabetic_foot.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "7d9b9d99203da045a7de48ad8cfcd1eefc54e55e6284d5a633ce56bb72e7c083",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Gall Stone Disease",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567742_gall_stone_disease.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "ace13a5b10f1d57c786e189a6e4735f917c0ef36f2a26fba77e7e75fb4b13300",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Ventral Hernia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567741_ventral_hernia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "beedaeb285879f4c02eca4322018ca84d06b4fcb408e6715f030cee7e11728f5",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Sickle Cell Disease",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568229_sickle_cell_disease.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9a2f90bfa9857bb6da40856c659cdf01baa8c05596e8ef79834f5f9769acdc06",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Female Infertility",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568410_female_infertility.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "ff1e30d4213991a514ee0005d0b791ad3713111abe6d14c989210903d90e5744",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Feeds and Fluids",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568622_feeds_fluids_in_neonates.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c4bbe7b82b079f04ac022f694f50e2e21b84d5bd4c2dc1d602609b7fecb01d65",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Thermal Care",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568617_thermal_care_newborn.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9df8217c91474c7fa21c7a8fbb41dbf40b2efe77899d7e36ebd7e828228c1b4c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Triage",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_emergency_triage.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "093af83f8bf660fcfecd94375ff8b1b7d93a4b59af3ffdcdff448764297c2602",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Hypoglycemia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_hypoglycemia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "bef4a69e7af8640719b142d6eac969a3c18631b2c7638a329d6dd52f59ab0b94",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Jaundice",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_jaundice.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "19aadebc9175451e411416f50a78a2c2009116208205082a12ccdd978f46ac12",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Seizures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568620_neonatal_seizures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b5e045f4fc8a6104b141d4b51aa536e5c4ea3de18e272e721c609655f2395676",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Transport",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_neonatal_transport.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "37cf031358a44efb375d5b72dcc3afb9bb2f155bedaaba8ea1fef0b6e31e91bf",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Post Asphyxial Management of Neonates",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_post_asphyxial.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c9d29c75bbc0556dbe2f81e0fcfea86eb63b156e5a5b97fb3b175a4fd2e800a0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Respiratory Distress in Neonates",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568619_respiratory_distress.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "183dc029729f56e811a47f2a616c481dbdd3c013c49cf6662dc209b33c666b18",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Neonatal Sepsis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568618_sepsis_neonates.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "44c5b9c5cbf38c7ef4eabd4acc09a3abbccfa90dabc110d60bf2a4a67cc0fd29",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Breast Cancer",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568905_breast_cancer.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "87d1be39fc1b6ecc8a97f13b263da083f85ce830f851cfd66e3b53f6a704a3eb",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Oral and Lip Cancer",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568903_lip_and_oral_cancer.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "728c51fd13d44bfd750172bde09e2d29063a3775db513178bf9d94c63b8d173b",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Lung Cancer",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726568902_lung_cancer.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e4d1108a7c5aeef5e9bb2e07cedff1291f2597ae946fd325f377755201d312e0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Cataract",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569103_cataract.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "49468b3049e0e79f54e4a15070a05a2e7920f595cc7dc2044a9151504f253517",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Diabetic Retinopathy",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_diabetic_retinopathy.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b8e0101481abcdf15ae895cfde91b6f4854718ee30af844757f0c5f23d5cb98d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Glaucoma",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569102_glaucoma.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "13cbe97854a6219b37576c130f5eac3fbd7a59ceced3821eb28f8fccbeb0e52d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Septic arthritis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474671_septic.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "694df2b0839f4f50aa5c3700ff60020c490e81017417decf145d68079d09de41",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Supracondylar fracture of Humerus in Children",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1728474669_supracondylar_fracture.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "c0fda9d3c4a726ab7125c1861abcef68adc65b510b1752cdf0709d5c26078364",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Scrotum",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569369_acute_scrotum_in_children.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "5f6f646e0a8275272eb0f02df62e70e73b95cc4326f4a91a66b11a5f0f5b0121",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hernia in children/ Congenital Hernia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_congenital_inguinal_hernias.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "304d14413a58979e07c9660323013bce03319b966713cdda2af80c58bef0442b",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Constipation",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_constipation.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "cbdb2e544d1cc9f7604ba97e3881806a45f05095fd6d2be2206f824a0d767653",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Empyema",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569368_empyema_thoracis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "6e9f2611c5f5a0b9c46067ad3d94eb111a73356100d3781489deeb3f358f4e0e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Undescended Testes",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726569367_undescended_testis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "71542b05af252b14884574c7eebd540a30ea4959516f84b6672049ee8dd33612",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Aortic Syndrome",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643579_1_acute_aortic_syndrome.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "2e245de9ea5502197ced3d44c2dc916a15836768c7580e6d2cb166431359a0c4",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Limb Ischemia",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_2_acute_limb_ischemia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "ea5d03919a86bb8b621dc25c22f399b18ef49454667a0e337ef4e5b285ca177a",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Chest Trauma",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643578_3_chest_trauma.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "726800c0297771a3a6144112717411c1ec29e3001f3beaba34f55292c5707e94",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Chronic Lower Limb Ischemia (CLLI)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643577_4_chronic_lower_limb_ischemia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "68591456510b5309877e713e01ed83dbd1dbd72a542e268a748e46c7a4e98b79",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Surgical Management of Coronary Artery Disease",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726643576_5_surgery_for_cad.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f7998f201ceb0f3e344aafd42ce47b979919db1172e6bfec952d57a80fe6a94c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Drainage of Intra Abdominal Abscess",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644030_1_image_guided_drainage_of_intra_abdominal_abscess.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "929cf7bb2c1d999b980456739983dfef19e96045261c69ebdef904f15801b7f1",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Management of Haemoptysis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_2_image_guided_management_of_haemoptysis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "6ba477084f8e6def78d821e5b92b4ca1ac6ff3aa2e2db32966680acb3d579f19",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Therapies for Primary Liver Tumors",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644027_3_therapies_for_primary_liver_tumors.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "252f1756df2a459ea6a026446d776de9422d236a87b8b6d01b67e19b2be0b13e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Management of Obstructive Jaundice",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644019_4_image_guided_management_of_obstructive_jaundice.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "40c1d1ad9e3cbc3cd47e48908a0a8db401d6b597b8e6b5a1af5cb2823f7e44dd",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Management of Stroke",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644021_5_image_guided_management_of_stroke.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "dee85a5f4d4ccfa9f5dd122862a23f5d76ecc3a066a87393f86e98951d3c5b0f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Management of Vaginal Bleeding",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644012_6_image_guided_management_of_vaginal_bleeding.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "cf608d06088b8447e107429ff1f92bbcf669486249c8fdc0177cb56aec7068be",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Image Guided Management of Varicose Veins (Chronic Venous Insufficiency)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726644017_7_image_guided_management_of_varicose_veins.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": null,
+    "reference_status": "unavailable",
+    "reference_pdf_pages": null,
+    "historical_source": false
+  },
+  {
+    "title": "Suspected Brain Tumor",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_1_brain_tumors.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "837cfaa23177c52c89805994757db1b64a4eae71a35aff8055a776ff6b718a6d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Head Injury",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645069_2_head_injury.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "50ccc787d847928f7fd093b1b36b76cdec4aa6bea940a384223c849f92b3db6c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Spinal Injury",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645068_3_spinal_injury.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "22b6816f1ac010a3f2183f16eea7afe2b23f21c0b66b8ea2f3ad9c13e24bfd86",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Ankle Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_1_ankle_fractures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "96340c725891bbea5c034b984884eb9c1ce1f87d0bfb67affafa77863a1758b0",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Distal Femur Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_2_distal_femur_fractures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "62c590d262f8efc8705078539ea87a647b5240997584bdfa5aef57dbfda69b2d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Fracture Distal End Radius",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_3_fracture_distal_end_radius.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "0dfba5dfacfc86adae1009e899ab52a0358a1287b8f7178f4b797d584cebf693",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Fracture Neck of Femur",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "a563201b20dd8c8a3e5ca83cb7ebe1f086a2566c4b53a2f7665db115d1d8d238",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Hip Osteoarthritis",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_5_hip_oa.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "b7c3e87e00c7b08531679c0166a35e43cd11e380efc38e88c48ae9dd61c77728",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Intertrochanteric Femoral Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_6_intertrochanteric_femoral_fractures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "ff482f8236f4267f518b985e8d051bd311971fb46009aeb6a3d8ad8f8f5aec6b",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Lower Back Pain",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_7_low_back_pain.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9ae545b64f6c6d11cf0b2c55e440cae7671ad0e3ab30b4e6fd9c55e488d4e998",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 7,
+    "historical_source": false
+  },
+  {
+    "title": "Neck Pain",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_8_neck_pain.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9923624be40c1b18bbc8bdee3a56289ddadf1c05d8083d7d1484d00d4959355e",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Open Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "cdd64004d5dec608a7eb8749c22d86f57ce9f29b995024c1f1b9d133e3f0270d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Osteoarthritis of Knee Joint",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_10_osteoarthritis.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "9fb114f7b0567dcbbac21a9e60edc654ea2ca29ffffaa57a56291174b0ca6618",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Tibial Plateau Fractures",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1742815718_tibialplateaufractures.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "aaf975a62aa3f04b87679f6cfaa76f0a9f872fe500da3a3464a7e10ed226972d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Acute Rheumatic Fever",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_1_acute_rheumatic_fever.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "e5564734ae99152ebaf459812c9a81db8fc48cd9b945e2233c8f59da52d15640",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Critical Heart Disease in the Newborn",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_2_critical_heart_disease_in_the_newborn.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "38714fe0d77015e5cfda2bf72565be5227aabedb087c1472fdcb1c9b2b439c8c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Pediatric Heart Failure",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651147_3_pediatric_heart_failure.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "fdcba849649dd88d70ddbd155e869510599c9bc5dccf0400c1a738f336985389",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 2,
+    "historical_source": false
+  },
+  {
+    "title": "Kawasaki Disease",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651146_4_kawasaki_disease_new.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "29f104f8ca166cc0d1ba7e29de4755638db5d0e99d7ff994ad5f492899e347dd",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Left to Right Shunt Lesions",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651145_5_left_to_right_shunt_lesions.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "d0c0e695f19263003d3bd21e8aca92de52d8ef9649e1044dbaf1d0d1851952e1",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Tachyarrhythmias",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726651144_6_tachyarrhythmia.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "f07615d1163196d10e029930de32bea19d4e08733fd3ed51d928d0e2577c6460",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 1,
+    "historical_source": false
+  },
+  {
+    "title": "Paediatric and Extrapulmonary Tuberculosis (STW Volume II)",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131854_icmr_stw_ptb_eptb.pdf",
+    "kind": "workflow",
+    "catalog": "https://www.icmr.gov.in/standard-treatment-workflows-stws",
+    "reference_sha256": "95f06c22b936875baf358853e598e4425dfc667d1857fae8d64c9d3884490ad2",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 32,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Guidelines for Management of Type 2 Diabetes (2018)",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "d2dfa8e147e9f047bf11ff7b956a20ed67a034bda36cdf8d22ff4ff113d49d57",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 82,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019)",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Treatment_Guidelines_2019_Final.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "74e988ffe0603263ce131d043a187302d5845fbc4ff30aa74f9190ce99ff5016",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 206,
+    "historical_source": true
+  },
+  {
+    "title": "ICMR Pancreatic Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/consensu_3.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "33b65de12be73a941e032160307d53437fb73d7f3951f352365ae6483e009bfd",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 62,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Breast Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Breast_Cancer.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "a17b70025de98015cbdf41edc911eca384fff1aad07eecf6e80266f72b153c77",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 42,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Cervical Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Consensus%20Document%20for%20The%20Management%20of%20Cancer%20Cervix_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "0dd2ea3c2f6d34098e9ed935b6affe45ef8f293edce0d962ed2f0e12e004cbaa",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 61,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Colorectal Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Colorectal%20Cancer_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "bd99625d402e21733d1f396d95fd45754e9245d2c4702c4f55a784d1cce6a839",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 89,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Esophageal Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Esophagus%20final%20ICMR2014_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "a248a5f9ea65efbf46e2dd2bc8cfdf998ca99ea1d8de77b791ee168eb937b891",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 42,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Gallbladder Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/GALLBLADDER%20CANCER_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "84733143fcf97a3dd714e7d65b0638de84593d6da4bac34d55b589c2ac7ca132",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 65,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Larynx and Hypopharynx Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Larynx%20and%20Hypopharynx%20Cancers_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "c5925068083159cf26d7d83ebdcb84503b56ef63e85414b4be912d08b05c3659",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 48,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Multiple Myeloma Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Multiple%20Myeloma_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "bdb245701a85b1f24e5c76463e3f2d347e525c1f7c3f4a1e338f4f48c3fe6a46",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 62,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Prostate Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Prostate_Cancer_Consensus_Doc.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "9bc0c95380e746dd5dbfb10ef2e4fdccfdf084c5955798f0b09951fe8c7c9924",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 67,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Ovarian Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Ovarian_Cancer.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "4a72af4abcafb5d689b6306a4ddc8016a4ac5c31d2b30597d6c7311e782ec7c4",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 68,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Soft Tissue Sarcoma and Osteosarcoma Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/SARCOMA%20AND%20OSTEOSARCOMA%20final%20pdf_0.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "1dcf87f552bdc8b2c00a061f7c8dbb9b07508f3673f3058cb679ac3dbc434c9f",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 50,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Tongue Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/tongue.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "89e96b335e81215f2f2fdbb46ec87b226095a893a2ffd410582a5178d76fa42c",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 54,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR Uterine Cancer Consensus Guideline",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Uterine_Cancer.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": "3830c422bc2b067d02b5eb476601126710d45471b5a754fc9fc15d17e4f4b56d",
+    "reference_status": "indexed",
+    "reference_pdf_pages": 40,
+    "historical_source": false
+  },
+  {
+    "title": "ICMR National Guidelines for Management of Retinoblastoma",
+    "url": "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/RB_Guidelines.pdf",
+    "kind": "guideline",
+    "catalog": "https://www.icmr.gov.in/guidelines",
+    "reference_sha256": null,
+    "reference_status": "unavailable",
+    "reference_pdf_pages": null,
+    "historical_source": false
+  }
+]

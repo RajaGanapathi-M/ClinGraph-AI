@@ -1,0 +1,27 @@
+backend/.env
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/official_corpus/pdfs/
+data/official_corpus/download_report.json
+data/graph/
+*.sqlite3
+*.zip
+
+# Additional protection
+.env
+.env.*
+!.env.example
+*.dump
+*.pdf
+*.log
+*.pem
+*.key
+*.safetensors
+*.bin
+*.pt
+*.pth
+data/backup/
+.cache/

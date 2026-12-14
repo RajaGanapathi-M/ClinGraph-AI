@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "Document": 173,
+    "Page": 1168,
+    "EvidenceChunk": 20119,
+    "LexicalTerm": 25454,
+    "ClinicalConcept": 14604,
+    "EntityMention": 50180
+  },
+  "total_nodes": 111698,
+  "structural_nodes": 21460,
+  "total_relationships": 401988,
+  "ready_documents": 173,
+  "source_kinds": [
+    "workflow",
+    "guideline"
+  ],
+  "incomplete_documents": 0,
+  "orphan_nodes": 0,
+  "embedded_chunks": 20119,
+  "node_target_met": true,
+  "clinical_validation_completed": false
+}
