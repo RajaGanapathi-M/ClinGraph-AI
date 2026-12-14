@@ -1,4 +1,5 @@
 import json
+import os
 import re
 
 from app.services.llm_client import CloudLLMClient, LLMError
@@ -132,7 +133,14 @@ def generate_answer(result):
             {
                 "role": "user",
                 "content": json.dumps({
-                    "question": result.get("question"),
+                   "question": (
+                    "Summarize the retrieved guideline sources "
+                    "for educational research. Identify their "
+                    "topics without giving diagnosis, treatment "
+                    "or medication recommendations."
+                    if os.getenv("PUBLIC_DEMO", "0").strip() == "1"
+                    else result.get("question")
+                ), 
                     "evidence": evidence
                 }, ensure_ascii=False)
             }

@@ -53,28 +53,39 @@ app.add_middleware(
 
 
 # ==========================================
-# PUBLIC DEMO AND SECURITY CONFIGURATION
+# PUBLIC DEMO AND LLM CONFIGURATION
 # ==========================================
 
-DEMO_ACCESS_TOKEN = os.getenv("DEMO_ACCESS_TOKEN", "").strip()
+DEMO_ACCESS_TOKEN = os.getenv(
+    "DEMO_ACCESS_TOKEN", ""
+).strip()
 
 PUBLIC_DEMO = os.getenv(
     "PUBLIC_DEMO", "0"
 ).strip() == "1"
 
-print(
-    f"PUBLIC_DEMO active: {PUBLIC_DEMO}",
-    flush=True
-)
+PUBLIC_LLM = os.getenv(
+    "PUBLIC_LLM", "0"
+).strip() == "1"
+
+ENABLE_LLM = os.getenv(
+    "ENABLE_LLM", "0"
+).strip() == "1"
+
+print(f"PUBLIC_DEMO active: {PUBLIC_DEMO}", flush=True)
+print(f"PUBLIC_LLM active: {PUBLIC_LLM}", flush=True)
+print(f"ENABLE_LLM active: {ENABLE_LLM}", flush=True)
+
+
+# ==========================================
+# RATE LIMIT CONFIGURATION
+# ==========================================
 
 request_times = deque()
 request_lock = Lock()
 
 RATE_LIMIT = 60
 RATE_LIMIT_WINDOW = 60
-
-
-# Require token only for private Render deployment
 
 if (
     os.getenv("RENDER")
@@ -92,8 +103,7 @@ def verify_demo_access(
     token: str = Header(default="", alias="X-Demo-Token")
 ):
 
-    # Public mode: no token required
-
+    # Public mode does not require an access token
     if PUBLIC_DEMO:
 
         now = monotonic()
@@ -117,8 +127,7 @@ def verify_demo_access(
 
         return
 
-    # Private mode: validate access token
-
+    # Private mode requires a valid token
     if DEMO_ACCESS_TOKEN:
 
         if not secrets.compare_digest(
@@ -207,11 +216,54 @@ def search(req: Question):
             req.limit
         )
 
-    # Step 2: Optional LLM generation
-    # Public demo remains source-retrieval only
+    # Step 2: Check whether generation is permitted
 
-    if req.use_llm and not PUBLIC_DEMO:
-        result = generate_answer(result)
+    allow_generation = (
+        ENABLE_LLM
+        and req.use_llm
+        and result.get("status") == "success"
+        and bool(result.get("results"))
+        and (
+            not PUBLIC_DEMO
+            or (
+                PUBLIC_LLM
+                and result.get("intent") == "lookup"
+            )
+        )
+    )
+
+    # Step 3: Generate source-grounded summary
+
+    if allow_generation:
+
+        try:
+
+            result = generate_answer(result)
+
+        except Exception as error:
+
+            print(
+                f"LLM generation failed: {type(error).__name__}",
+                flush=True
+            )
+
+            # Preserve existing graph retrieval results
+
+            result["answer"] = None
+            result["answer_sources"] = []
+            result["answer_status"] = "generation_failed"
+            result["answer_mode"] = "graphrag_fallback"
+            result["answer_clinically_validated"] = False
+
+    else:
+
+        result.setdefault("answer", None)
+        result.setdefault("answer_sources", [])
+        result.setdefault("answer_status", "not_generated")
+        result.setdefault("answer_mode", "graphrag_fallback")
+        result.setdefault(
+            "answer_clinically_validated", False
+        )
 
     return result
 

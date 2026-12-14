@@ -103,8 +103,12 @@ class CloudLLMClient:
                 raise LLMError("API quota or rate limit exceeded")
 
             if not 200 <= response.status_code < 300:
+                print("Gemini status:", response.status_code)
+                print("Gemini response:", response.text[:2000])
+                print("Retry-After:", response.headers.get("Retry-After"))
+
                 raise LLMError(
-                    f"Provider HTTP error: {response.status_code}"
+                    f"Gemini HTTP error: {response.status_code}"
                 )
 
             result = response.json()
